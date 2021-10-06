@@ -14,7 +14,6 @@ but
 - handles also the *.css and *.js files of the module.
 
 ### Use as droplet
-{% raw %}
 ```html
 
 <p>some example text here</p>
@@ -24,9 +23,7 @@ but
 
 <p>just another html content here ...</p>
 
-```
-{% endraw %}
-  
+```  
 Params|Description
 -----|-----
 *sid*|The requested section_id.
@@ -42,7 +39,6 @@ Marker|Description
 *section_id*|Holds the section_id that was requested.  
 
 #### example given (twig)
-{% raw %}
 ```html
 
 {% autoescape false %}  
@@ -50,7 +46,6 @@ Marker|Description
 {% endautoescape %}
 
 ```
-{% endraw %}
 
 2021.10 - Aldus
 
