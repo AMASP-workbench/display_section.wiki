@@ -1,5 +1,5 @@
 ### Preface
-Private module study for [LEPTON-CMS][1] 5.x  
+Private module study for [LEPTON-CMS][1] >= 5.3  
 _This is nothing more and nothing less than a private playground._  
 
 Doxygen-generated [class-documentation](https://amasp-workbench.github.io/display_section/html/) is here: [classes](https://amasp-workbench.github.io/display_section/html/).
