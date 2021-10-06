@@ -2,7 +2,7 @@
 Private module study for [LEPTON-CMS][1] 5.x  
 _This is nothing more and nothing less than a private playground._  
 
-Doxygen-generated [class-documentation](../docs/html/) is here: [classes](../docs/html/).
+Doxygen-generated [class-documentation](https://amasp-workbench.github.io/display_section/docs/html/) is here: [classes](https://amasp-workbench.github.io/display_section/docs/html/).
 
 ### Requirements
 - [LEPTON CMS][1], Version >= 5.3
